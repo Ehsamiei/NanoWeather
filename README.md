@@ -60,9 +60,9 @@ Open the .ino file in Arduino IDE or PlatformIO.
 
 Install required libraries:
 
--<Adafruit SSD1306>
--<Adafruit GFX>
--<DHT sensor library>
+- `Adafruit SSD1306`
+- `Adafruit GFX`
+- `DHT sensor library`
 
 Select Arduino Nano as your board.
 
