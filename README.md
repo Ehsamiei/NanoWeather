@@ -15,7 +15,7 @@ The project also includes a **3D printed case (STL provided)** to make it a neat
 - Displays **humidity (%)** with a water droplet icon.
 - Updates every 2 seconds.
 - Designed to fit inside a custom **3D printed enclosure**.
-- Compatible with **Arduino Nano (old bootloader)**.
+- 3d model Compatible with **Arduino Nano (mini usb)**.
 
 ---
 
@@ -24,6 +24,14 @@ The project also includes a **3D printed case (STL provided)** to make it a neat
 - DHT11 sensor
 - 0.96" OLED display (SSD1306, I²C)
 - 3D-printed case (STL provided)
+
+---
+
+## 📂 Repository Contents
+- `src/` → Arduino code (`.ino`)
+- `case/STL/` → 3D printable STL files
+- `case/images/` → Rendered Photos of the case
+- `README.md` → Documentation
 
 ---
 
@@ -46,4 +54,27 @@ The project also includes a **3D printed case (STL provided)** to make it a neat
 
 > **Note:** If your DHT11 module does not include a pull-up resistor, add a 10kΩ resistor between DATA and VCC.
 
+## 💾 Uploading
 
+Open the .ino file in Arduino IDE or PlatformIO.
+
+Install required libraries:
+
+-<Adafruit SSD1306>
+-<Adafruit GFX>
+-<DHT sensor library>
+
+Select Arduino Nano as your board.
+
+Upload and run! 🎉
+
+## 🛠️ Component Placement
+Component placement is straightforward, but the DHT sensor extends slightly out of the back of the case. The lid snaps securely in place.
+
+---
+
+## 📜 License
+
+Released under the MIT License
+.
+Feel free to use, modify, and share this project.
